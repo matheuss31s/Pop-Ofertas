@@ -220,21 +220,6 @@ export default function ClienteProduct() {
     }
   };
 
-  const handleOrder = async () => {
-    try {
-      await axios.post(`${API_URL}/api/orders`, {
-        produto_id: product.id,
-        quantidade: orderQuantity
-      });
-      
-      setShowOrderDialog(false);
-      toast.success("Pedido realizado com sucesso!");
-      navigate("/cliente/pedidos");
-    } catch (error) {
-      toast.error(error.response?.data?.detail || "Erro ao fazer pedido");
-    }
-  };
-
   const getPrice = () => {
     if (product?.promocao && product?.preco_promocional) {
       return product.preco_promocional;
