@@ -65,7 +65,7 @@ export default function ClienteHome() {
       const params = [];
       
       if (search.trim()) params.push(`search=${encodeURIComponent(search)}`);
-      if (categoria) params.push(`categoria=${encodeURIComponent(categoria)}`);
+      if (categoria && categoria !== "all") params.push(`categoria=${encodeURIComponent(categoria)}`);
       if (showPromo) params.push(`promocao=true`);
       
       const response = await axios.get(url + params.join("&"));
@@ -141,7 +141,7 @@ export default function ClienteHome() {
               <SelectValue placeholder="Categoria" />
             </SelectTrigger>
             <SelectContent>
-              <SelectItem value="">Todas</SelectItem>
+              <SelectItem value="all">Todas</SelectItem>
               {categories.map((cat) => (
                 <SelectItem key={cat} value={cat}>{cat}</SelectItem>
               ))}
