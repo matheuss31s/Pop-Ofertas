@@ -1,0 +1,136 @@
+{
+  "summary": {
+    "tests_run": 21,
+    "tests_passed": 21,
+    "success_rate": 100.0,
+    "timestamp": "2026-01-01T15:18:44.064715"
+  },
+  "results": [
+    {
+      "test": "Health Check",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-01T15:18:42.885929"
+    },
+    {
+      "test": "API Root",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-01T15:18:42.921066"
+    },
+    {
+      "test": "Admin Login",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-01T15:18:43.184048"
+    },
+    {
+      "test": "Cliente Registration",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-01T15:18:43.444917"
+    },
+    {
+      "test": "Vendedor Registration",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-01T15:18:43.702301"
+    },
+    {
+      "test": "Admin Dashboard Stats",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-01T15:18:43.736415"
+    },
+    {
+      "test": "Dashboard Field total_users",
+      "success": true,
+      "details": "Value: 3",
+      "timestamp": "2026-01-01T15:18:43.736877"
+    },
+    {
+      "test": "Dashboard Field total_clientes",
+      "success": true,
+      "details": "Value: 1",
+      "timestamp": "2026-01-01T15:18:43.736892"
+    },
+    {
+      "test": "Dashboard Field total_vendedores",
+      "success": true,
+      "details": "Value: 1",
+      "timestamp": "2026-01-01T15:18:43.736898"
+    },
+    {
+      "test": "Dashboard Field total_admins",
+      "success": true,
+      "details": "Value: 1",
+      "timestamp": "2026-01-01T15:18:43.736902"
+    },
+    {
+      "test": "Get All Users",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-01T15:18:43.771022"
+    },
+    {
+      "test": "Users List Structure",
+      "success": true,
+      "details": "Found 3 users",
+      "timestamp": "2026-01-01T15:18:43.771479"
+    },
+    {
+      "test": "Create Product",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-01T15:18:43.806526"
+    },
+    {
+      "test": "List Products (Visitor)",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-01T15:18:43.881703"
+    },
+    {
+      "test": "Products Response Structure",
+      "success": true,
+      "details": "Found 1 products",
+      "timestamp": "2026-01-01T15:18:43.882265"
+    },
+    {
+      "test": "Get Public Banners",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-01T15:18:43.916936"
+    },
+    {
+      "test": "Add to Favorites",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-01T15:18:43.956032"
+    },
+    {
+      "test": "Get Favorites List",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-01T15:18:43.989850"
+    },
+    {
+      "test": "Get Conversations",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-01T15:18:44.028188"
+    },
+    {
+      "test": "Get Notifications",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-01T15:18:44.063966"
+    },
+    {
+      "test": "Notifications Structure",
+      "success": true,
+      "details": "Found 0 notifications",
+      "timestamp": "2026-01-01T15:18:44.064445"
+    }
+  ]
+}
