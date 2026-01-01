@@ -401,7 +401,7 @@ export default function ClienteProduct() {
             <Button
               variant="outline"
               size="icon"
-              onClick={handleShare}}
+              onClick={handleShare}
               data-testid="btn-share"
             >
               <Share2 className="w-5 h-5" />
