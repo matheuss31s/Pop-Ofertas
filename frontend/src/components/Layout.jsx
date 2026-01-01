@@ -11,6 +11,7 @@ import {
   X,
   Home,
   Heart,
+  ShoppingBag,
   MessageCircle,
   Bell,
   LogOut,
