@@ -18,18 +18,13 @@ import {
   Star,
   MessageCircle,
   Share2,
-  ShoppingCart,
   AlertTriangle,
   Send,
-  ArrowLeft,
   Store,
   Package,
   ChevronLeft,
   ChevronRight,
-  X,
-  Image,
-  Mic,
-  Video as VideoIcon
+  X
 } from "lucide-react";
 
 const API_URL = process.env.REACT_APP_BACKEND_URL;
