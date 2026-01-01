@@ -441,7 +441,7 @@ export default function ClienteProduct() {
           <Separator />
 
           {/* Chat Section */}
-          <Card>
+          <Card id="chat-section">
             <CardHeader className="pb-2">
               <div className="flex items-center justify-between">
                 <CardTitle className="text-lg flex items-center gap-2">
