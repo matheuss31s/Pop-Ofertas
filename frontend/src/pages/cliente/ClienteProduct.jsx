@@ -65,10 +65,6 @@ export default function ClienteProduct() {
   const [showReportDialog, setShowReportDialog] = useState(false);
   const [reportReason, setReportReason] = useState("");
   const [reportDescription, setReportDescription] = useState("");
-  
-  // Order state
-  const [showOrderDialog, setShowOrderDialog] = useState(false);
-  const [orderQuantity, setOrderQuantity] = useState(1);
 
   useEffect(() => {
     fetchProduct();
