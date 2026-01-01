@@ -1,0 +1,159 @@
+{
+  "project_name": "PopOferta",
+  "design_philosophy": {
+    "identity": "Digital Popular Market (O Feirão Digital)",
+    "core_values": [
+      "Vibrant & Energetic (Not Corporate)",
+      "Trustworthy (Verified Sellers)",
+      "Accessible (High Contrast, Clear Text)",
+      "Fast (Quick Search, Direct Chat)"
+    ],
+    "visual_style": "Neo-Brutalist Market. High contrast, bold borders, vibrant magenta/gold accents against clean backgrounds. Organized chaos.",
+    "anti_patterns": [
+      "Do not use generic 'SaaS Blue' or 'Corporate Grey'.",
+      "Do not use gradients on text (readability first).",
+      "Do not hide prices or 'Add to Cart' buttons.",
+      "Avoid 'floating' elements without borders - everything needs a container."
+    ]
+  },
+  "typography": {
+    "font_family": {
+      "headings": "Chivo, sans-serif",
+      "body": "Public Sans, sans-serif"
+    },
+    "google_fonts_url": "https://fonts.googleapis.com/css2?family=Chivo:wght@400;700;900&family=Public+Sans:wght@400;500;600;700&display=swap",
+    "usage": {
+      "h1": "text-4xl md:text-5xl font-black tracking-tight text-foreground uppercase",
+      "h2": "text-3xl font-bold tracking-tight text-foreground",
+      "h3": "text-xl font-bold text-foreground/90",
+      "body": "text-base font-normal text-muted-foreground leading-relaxed",
+      "price": "text-2xl font-black text-primary tracking-tight",
+      "badge": "text-xs font-bold uppercase tracking-wider"
+    }
+  },
+  "colors": {
+    "palette_description": "High-contrast system. Magenta for action, Gold for value/status.",
+    "tailwind_config_extension": {
+      "colors": {
+        "brand": {
+          "magenta": "#E31C5F",
+          "gold": "#FFD700",
+          "dark": "#121212",
+          "light": "#F8F9FA"
+        }
+      }
+    },
+    "shadcn_variables": {
+      "light": {
+        "--background": "210 20% 98%",
+        "--foreground": "240 10% 3.9%",
+        "--card": "0 0% 100%",
+        "--card-foreground": "240 10% 3.9%",
+        "--popover": "0 0% 100%",
+        "--popover-foreground": "240 10% 3.9%",
+        "--primary": "340 80% 50%",
+        "--primary-foreground": "0 0% 98%",
+        "--secondary": "51 100% 50%",
+        "--secondary-foreground": "240 10% 3.9%",
+        "--muted": "240 4.8% 95.9%",
+        "--muted-foreground": "240 3.8% 46.1%",
+        "--accent": "51 100% 50%",
+        "--accent-foreground": "240 5.9% 10%",
+        "--destructive": "0 84.2% 60.2%",
+        "--destructive-foreground": "0 0% 98%",
+        "--border": "240 5.9% 90%",
+        "--input": "240 5.9% 90%",
+        "--ring": "340 80% 50%",
+        "--radius": "0.5rem"
+      },
+      "dark": {
+        "--background": "240 10% 4%",
+        "--foreground": "0 0% 98%",
+        "--card": "240 10% 6%",
+        "--card-foreground": "0 0% 98%",
+        "--popover": "240 10% 6%",
+        "--popover-foreground": "0 0% 98%",
+        "--primary": "340 80% 50%",
+        "--primary-foreground": "0 0% 98%",
+        "--secondary": "51 100% 50%",
+        "--secondary-foreground": "240 10% 3.9%",
+        "--muted": "240 3.7% 15.9%",
+        "--muted-foreground": "240 5% 64.9%",
+        "--accent": "51 100% 50%",
+        "--accent-foreground": "0 0% 98%",
+        "--destructive": "0 62.8% 30.6%",
+        "--destructive-foreground": "0 0% 98%",
+        "--border": "240 3.7% 15.9%",
+        "--input": "240 3.7% 15.9%",
+        "--ring": "340 80% 50%"
+      }
+    }
+  },
+  "layout": {
+    "structure": "Sidebar Navigation (Hamburger) + Main Content Area",
+    "grid_system": "Bento Grid for Categories, Masonry for Products",
+    "spacing": {
+      "container_padding": "p-4 md:p-8",
+      "section_gap": "gap-8",
+      "item_gap": "gap-4"
+    },
+    "sidebar": {
+      "desktop": "w-64 border-r bg-card fixed h-full hidden md:block",
+      "mobile": "Sheet/Drawer component triggered by Hamburger Icon"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 shadow-lg hover:shadow-xl transition-all duration-200 font-bold uppercase tracking-wide rounded-full",
+      "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/80 font-bold rounded-full",
+      "outline": "border-2 border-primary text-primary hover:bg-primary/10 font-bold rounded-full"
+    },
+    "cards": {
+      "product": "group relative bg-card border border-border rounded-xl overflow-hidden hover:shadow-2xl hover:-translate-y-1 transition-all duration-300",
+      "seller": "bg-card border border-border/50 rounded-lg p-4 flex items-center gap-4 hover:bg-accent/5 transition-colors"
+    },
+    "inputs": {
+      "default": "h-12 bg-background border-2 border-input focus:border-primary focus:ring-0 rounded-lg font-medium"
+    },
+    "badges": {
+      "sale": "bg-red-600 text-white font-black uppercase text-[10px] px-2 py-1 rounded-sm",
+      "new": "bg-blue-600 text-white font-bold uppercase text-[10px] px-2 py-1 rounded-sm",
+      "verified": "bg-green-500 text-white flex items-center gap-1 text-[10px] px-2 py-0.5 rounded-full"
+    }
+  },
+  "assets": {
+    "images": {
+      "hero_bg": "https://images.pexels.com/photos/15472155/pexels-photo-15472155.jpeg",
+      "market_vibe": "https://images.pexels.com/photos/30701180/pexels-photo-30701180.jpeg",
+      "product_sneaker": "https://images.pexels.com/photos/27298415/pexels-photo-27298415.jpeg",
+      "product_generic": "https://images.pexels.com/photos/4252965/pexels-photo-4252965.jpeg",
+      "placeholder_avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Felix"
+    },
+    "icons": "Use Lucide React (already installed). Use 'Store', 'ShoppingBag', 'MessageCircle', 'Menu', 'Search', 'Heart', 'Star'."
+  },
+  "motion": {
+    "hover_effects": "scale-105 transition-transform duration-200",
+    "page_transition": "animate-in fade-in slide-in-from-bottom-4 duration-500",
+    "micro_interactions": "Active states must have immediate visual feedback (ripple or color snap)."
+  },
+  "accessibility": {
+    "contrast": "Ensure text on Primary Color (#E31C5F) is White. Text on Secondary (#FFD700) must be Black.",
+    "focus_states": "Visible ring-2 ring-offset-2 ring-primary on all interactive elements.",
+    "labels": "All icon-only buttons must have aria-label."
+  },
+  "instructions_to_main_agent": [
+    "1. UPDATE TAILWIND CONFIG: Add the custom colors and font families defined above.",
+    "2. UPDATE INDEX.CSS: Replace the @layer base :root variables with the HSL values provided.",
+    "3. CREATE LAYOUT: Build a 'DashboardLayout' component that handles the Sidebar (Desktop) and Sheet (Mobile).",
+    "4. USE SHADCN: Use Shadcn components for complex interactions (Dialog, Sheet, Dropdown) but STYLE them using the classes defined in 'components' section.",
+    "5. FILE EXTENSIONS: Use .jsx for all React components (not .tsx).",
+    "6. DATA-TESTID: Add data-testid attributes to all buttons, inputs, and links (e.g., data-testid='login-btn').",
+    "7. MOCK DATA: Create a 'mockData.js' file for products/sellers to populate the UI immediately."
+  ],
+  "universal_guidelines": [
+    "Do not use gradients for backgrounds, use solid colors or subtle noise textures.",
+    "Use 'sonner' for toast notifications.",
+    "Ensure all images have alt text.",
+    "Mobile responsiveness is PRIORITY 1. Test everything on mobile view first."
+  ]
+}
