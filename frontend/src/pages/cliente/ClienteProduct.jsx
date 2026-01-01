@@ -719,55 +719,6 @@ export default function ClienteProduct() {
           </DialogFooter>
         </DialogContent>
       </Dialog>
-
-      {/* Order Dialog */}
-      <Dialog open={showOrderDialog} onOpenChange={setShowOrderDialog}>
-        <DialogContent>
-          <DialogHeader>
-            <DialogTitle>Confirmar Pedido</DialogTitle>
-          </DialogHeader>
-          <div className="space-y-4">
-            <div className="flex items-center gap-3 p-3 bg-muted rounded-lg">
-              {product.fotos && product.fotos[0] && (
-                <img
-                  src={product.fotos[0]}
-                  alt={product.nome}
-                  className="w-16 h-16 rounded object-cover"
-                />
-              )}
-              <div>
-                <p className="font-medium">{product.nome}</p>
-                <p className="text-lg font-bold text-primary">R$ {getPrice().toFixed(2)}</p>
-              </div>
-            </div>
-            <div>
-              <Label>Quantidade</Label>
-              <Input
-                type="number"
-                min={1}
-                max={product.estoque}
-                value={orderQuantity}
-                onChange={(e) => setOrderQuantity(parseInt(e.target.value) || 1)}
-                data-testid="input-quantity"
-              />
-            </div>
-            <div className="p-3 bg-muted rounded-lg">
-              <div className="flex justify-between">
-                <span>Subtotal</span>
-                <span className="font-bold">R$ {(getPrice() * orderQuantity).toFixed(2)}</span>
-              </div>
-            </div>
-          </div>
-          <DialogFooter>
-            <Button variant="outline" onClick={() => setShowOrderDialog(false)}>
-              Cancelar
-            </Button>
-            <Button onClick={handleOrder} data-testid="btn-confirm-order">
-              Confirmar Pedido
-            </Button>
-          </DialogFooter>
-        </DialogContent>
-      </Dialog>
     </Layout>
   );
 }
