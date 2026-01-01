@@ -9,7 +9,6 @@ import LoginPage from "./pages/LoginPage";
 import ClienteHome from "./pages/cliente/ClienteHome";
 import ClienteProduct from "./pages/cliente/ClienteProduct";
 import ClienteFavorites from "./pages/cliente/ClienteFavorites";
-import ClienteOrders from "./pages/cliente/ClienteOrders";
 import ClienteChat from "./pages/cliente/ClienteChat";
 import ClienteNotifications from "./pages/cliente/ClienteNotifications";
 import ClienteResponses from "./pages/cliente/ClienteResponses";
