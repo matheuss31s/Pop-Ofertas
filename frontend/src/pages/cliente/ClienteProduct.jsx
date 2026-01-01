@@ -391,11 +391,6 @@ export default function ClienteProduct() {
             <p className="text-3xl font-black text-primary">
               R$ {getPrice().toFixed(2)}
             </p>
-            {product.estoque > 0 ? (
-              <p className="text-sm text-green-600">Em estoque ({product.estoque} disponíveis)</p>
-            ) : (
-              <p className="text-sm text-red-600">Sem estoque</p>
-            )}
           </div>
 
           {/* Actions */}
