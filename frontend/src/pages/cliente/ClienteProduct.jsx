@@ -402,19 +402,22 @@ export default function ClienteProduct() {
           <div className="flex flex-wrap gap-3">
             <Button
               className="flex-1 min-w-[140px] bg-primary hover:bg-primary/90"
-              onClick={() => setShowOrderDialog(true)}
-              disabled={product.estoque === 0}
-              data-testid="btn-comprar"
-            >
-              <ShoppingCart className="w-4 h-4 mr-2" />
-              Comprar
-            </Button>
-            <Button
-              variant="outline"
               onClick={handleWhatsApp}
               data-testid="btn-whatsapp"
             >
+              <MessageCircle className="w-4 h-4 mr-2" />
               WhatsApp
+            </Button>
+            <Button
+              variant="outline"
+              className="flex-1 min-w-[140px]"
+              onClick={() => {
+                document.getElementById('chat-section')?.scrollIntoView({ behavior: 'smooth' });
+              }}
+              data-testid="btn-chat"
+            >
+              <Send className="w-4 h-4 mr-2" />
+              Enviar Mensagem
             </Button>
             <Button
               variant="outline"
@@ -427,7 +430,7 @@ export default function ClienteProduct() {
             <Button
               variant="outline"
               size="icon"
-              onClick={handleShare}
+              onClick={handleShare}}
               data-testid="btn-share"
             >
               <Share2 className="w-5 h-5" />
