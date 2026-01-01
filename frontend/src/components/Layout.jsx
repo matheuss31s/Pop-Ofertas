@@ -72,7 +72,6 @@ export default function Layout({ children, title }) {
         return [
           { icon: Home, label: "Vitrine", path: "/cliente" },
           { icon: Heart, label: "Favoritos", path: "/cliente/favoritos" },
-          { icon: ShoppingBag, label: "Meus Pedidos", path: "/cliente/pedidos" },
           { icon: MessageCircle, label: "Conversas", path: "/cliente/conversas", badge: unreadMessages },
           { icon: Bell, label: "Notificações", path: "/cliente/notificacoes", badge: unreadNotifications },
           { icon: HelpCircle, label: "Respostas", path: "/cliente/respostas" },
