@@ -39,7 +39,6 @@ function App() {
             <Route path="/cliente" element={<ClienteHome />} />
             <Route path="/cliente/produto/:id" element={<ClienteProduct />} />
             <Route path="/cliente/favoritos" element={<ClienteFavorites />} />
-            <Route path="/cliente/pedidos" element={<ClienteOrders />} />
             <Route path="/cliente/conversas" element={<ClienteChat />} />
             <Route path="/cliente/conversas/:chatId" element={<ClienteChat />} />
             <Route path="/cliente/notificacoes" element={<ClienteNotifications />} />
