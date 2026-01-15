@@ -24,11 +24,11 @@ client = AsyncIOMotorClient(mongo_url)
 db = client[os.environ['DB_NAME']]
 
 # JWT Config
-JWT_SECRET = os.environ.get('JWT_SECRET', 'popoferta_secret_key_2024')
+JWT_SECRET = os.environ.get('JWT_SECRET', 'popofertas_secret_key_2024')
 JWT_ALGORITHM = "HS256"
 JWT_EXPIRATION_HOURS = 24 * 30  # 30 days for remember me
 
-app = FastAPI(title="PopOferta API")
+app = FastAPI(title="PopOfertas API")
 api_router = APIRouter(prefix="/api")
 security = HTTPBearer(auto_error=False)
 
@@ -1314,7 +1314,7 @@ async def websocket_endpoint(websocket: WebSocket, token: str):
 
 @api_router.get("/")
 async def root():
-    return {"message": "PopOferta API v1.0", "status": "online"}
+    return {"message": "s API v1.0", "status": "online"}
 
 @api_router.get("/health")
 async def health():
